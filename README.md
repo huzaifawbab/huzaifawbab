@@ -13,8 +13,8 @@ Edge-Efficient Multimodal Sensor Fusion — LiDAR-camera fusion using unified Bi
 `MS Thesis` · `In Progress`
 
 **2. Deep Learning & Computer Vision**
-LMA-UNet: Brain Tumor Segmentation — Lightweight attention-based U-Net with MobileNetV3 encoder for MRI segmentation
-`0.8436 Dice` · `3.73ms inference`
+[HyperEdgeLMAUNet: Edge MRI Brain Tumor Segmentation](https://github.com/huzaifawbab/mri-segmentation-edge-unet) — Structurally reparameterizable RepViT attention U-Net with Grad-CAM++ on BRISC 2025
+`0.8641 Dice` · `79.4% W-mIoU` · `2.55ms T4 FP16` · `4.99M Params` · [`v1.0.0`](https://github.com/huzaifawbab/mri-segmentation-edge-unet/releases/tag/v1.0.0)
 
 **3. Machine Learning Engineering**
 Credit Risk Modeling Pipeline — Modular Python pipeline covering raw-data validation, transformation, and preprocessing
